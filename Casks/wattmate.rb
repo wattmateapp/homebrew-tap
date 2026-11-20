@@ -1,6 +1,6 @@
 cask "wattmate" do
-  version "1.7"
-  sha256 "22c2a08a693c2f14ed6c45ab61348d9f332c9dc5d75811fc76158268775ce089"
+  version "1.8"
+  sha256 "2d3a8d2315ab0311461fc0d69e1c880a09b87c4f025db31526562b5228ee6e8d"
 
   url "https://wattmateapp.com/download/WattMate-#{version}.dmg"
   name "WattMate"
