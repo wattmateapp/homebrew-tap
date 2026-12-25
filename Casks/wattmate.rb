@@ -1,10 +1,10 @@
 cask "wattmate" do
-  version "1.8.2"
-  sha256 "3ee71d52f463a209eab8cf75f2ee4f5c54c582df86bdbeeb578f72eae8c0ca2a"
+  version "1.9"
+  sha256 "2aeb189388425850278c7c25f2345c7a2b9a8b5aad004d66a27799c892f18037"
 
   url "https://wattmateapp.com/download/WattMate-#{version}.dmg"
   name "WattMate"
-  desc "Menu bar monitor showing battery use per app and minutes saved by quitting"
+  desc "Activity and battery monitor, in plain words"
   homepage "https://wattmateapp.com/"
 
   livecheck do
